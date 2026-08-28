@@ -1,6 +1,6 @@
 <div align="center">
 
-![License](https://img.shields.io/github/license/Harry-Not-Potter/wg-manager)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Stars](https://img.shields.io/github/stars/Harry-Not-Potter/wg-manager)
 
 </div>
